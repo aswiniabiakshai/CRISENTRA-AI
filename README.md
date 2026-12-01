@@ -28,5 +28,13 @@ CRISENTRA AI is an AI-based disaster intelligence application designed to analyz
 ## Project Purpose
 To explore how Data Science and Artificial Intelligence can support disaster response by transforming emergency messages into actionable intelligence.
 
+## 🎥 Project Demo
+
+Watch the CRISENTRA AI application walkthrough:
+
+[▶ Watch CRISENTRA AI Product Demo](demo/CRISENTRA_AI_Product_Demo.mp4)
+
+The demo showcases citizen report submission, AI-powered disaster message analysis, humanitarian classification, priority assessment, and the Rescue Command Dashboard.
+
 ## Author
 Aswini S
