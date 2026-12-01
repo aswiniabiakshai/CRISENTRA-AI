@@ -30,11 +30,17 @@ To explore how Data Science and Artificial Intelligence can support disaster res
 
 ## 🎥 Project Demo
 
-Watch the CRISENTRA AI application walkthrough:
+Watch the CRISENTRA AI Product Demo:
 
-[▶ Watch CRISENTRA AI Product Demo](CRISENTRA_AI_Product_Demo.mp4)
+[▶ Watch CRISENTRA AI – Product Demo](https://drive.google.com/file/d/1tLRKMev7__76tR_EP8hifmamwT-nqQIM/view?usp=drive_link)
 
-The demo showcases citizen report submission, AI-powered disaster message analysis, humanitarian classification, priority assessment, and the Rescue Command Dashboard.
-
+The demo showcases:
+- Citizen emergency report submission
+- AI-powered disaster message classification
+- Information extraction and confidence scoring
+- Actionability and completeness assessment
+- Emergency priority assessment
+- Rescue Command Dashboard
+- 
 ## Author
 Aswini S
